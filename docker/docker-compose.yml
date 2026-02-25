@@ -1,0 +1,68 @@
+services:
+  postgres:
+    image: crpi-35xwxmfks2ouwnqn.cn-shanghai.personal.cr.aliyuncs.com/sparkx/pgvector:15
+    container_name: sparkx-postgres
+    environment:
+      POSTGRES_USER: sparkx
+      POSTGRES_PASSWORD: 123123
+      POSTGRES_DB: sparkx
+    volumes:
+      - ./pg-data:/var/lib/postgresql/data
+      - ./sql/sparkx.sql:/docker-entrypoint-initdb.d/sparkx.sql
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sparkx -d sparkx"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    #image: crpi-35xwxmfks2ouwnqn.cn-shanghai.personal.cr.aliyuncs.com/sparkx/sparkx-backend:1.1.2
+    build:
+      context: ..  # 指向您运行 mvn package 的目录
+      dockerfile: docker/backend/Dockerfile # 指向 docker/backend 目录下的 Dockerfile
+    container_name: sparkx-backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mcp-server:           # 确保 OCR 服务启动
+        condition: service_started
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/sparkx
+      SPRING_DATASOURCE_USERNAME: sparkx
+      SPRING_DATASOURCE_PASSWORD: 123123
+      SPRING_MVC_ASYNC_REQUEST_TIMEOUT: 120000
+      SERVER_TOMCAT_CONNECTION_TIMEOUT: 120000
+    ports:
+      - "8989:8989"
+    volumes:
+      # 将容器内的 /data/upload 映射到项目根目录下的 upload 文件夹
+      # 这样文件才能真正保存下来，且避免容器内的权限问题
+      - ../upload:/data/upload
+      # 可选：映射日志方便排查
+      - ./backend/logs:/app/logs
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/frontend/Dockerfile
+    container_name: sparkx-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+# --- 修正后的 OCR MCP 服务 ---
+  mcp-server:
+    build: ./ocr-mcp      # 确保 textin_mcp.py 在 ./ocr-mcp 文件夹内
+    container_name: sparkx-ocr-mcp
+    restart: always
+    environment:
+      - APP_ID=293d2046f4b4c66ebed8b4dc357beb8c      # 移除了多余引号
+      - APP_SECRET=bc8bdc55985067bd2d5aab0d45224eae  # 移除了多余引号
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy

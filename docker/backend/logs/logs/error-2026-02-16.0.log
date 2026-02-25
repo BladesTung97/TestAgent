@@ -1,0 +1,427 @@
+2026-02-16 14:35:02.834 [http-nio-8989-exec-3] ERROR s.web.config.ExceptionHandlerConfig -org.springframework.web.servlet.resource.NoResourceFoundException: No static resource image/20260216/3c7bd123c0c24da090e1997997af757b.jpg.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-02-16 14:36:08.819 [http-nio-8989-exec-9] ERROR s.web.config.ExceptionHandlerConfig -org.springframework.web.servlet.resource.NoResourceFoundException: No static resource image/20260216/3c7bd123c0c24da090e1997997af757b.jpg.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-02-16 14:36:11.606 [http-nio-8989-exec-8] ERROR s.web.config.ExceptionHandlerConfig -org.springframework.web.servlet.resource.NoResourceFoundException: No static resource image/20260216/3c7bd123c0c24da090e1997997af757b.jpg.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-02-16 14:36:31.502 [http-nio-8989-exec-6] ERROR s.web.config.ExceptionHandlerConfig -org.springframework.web.servlet.resource.NoResourceFoundException: No static resource image/20260216/3c7bd123c0c24da090e1997997af757b.jpg.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-02-16 14:36:34.211 [http-nio-8989-exec-1] ERROR s.web.config.ExceptionHandlerConfig -org.springframework.web.servlet.resource.NoResourceFoundException: No static resource image/20260216/3c7bd123c0c24da090e1997997af757b.jpg.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2026-02-16 14:36:36.064 [ThreadPoolTaskExecutor-1] ERROR s.service.helper.ApplicationHelper -调用的消息: message [UserMessage { name = null contents = [TextContent { text = "建设管理部信息化的工作思路？
+
+Answer using the following information:
+建设管理部数字化工作思路
+
+2.开发建设系统移动端（APP\小程序待领导决策），参考集团12345系统模式，建管部2个系统数据可在移动端推送集团管理层、决策层；聚合建管部2个系统审批流，在同一个移动端实现线上审批；建立健全系统需求管理与反馈机制，系统问题可直接在系统内反馈，确保事业部室、子公司及集团之间的有效沟通。（10月底） 3.依托信息服务中心目前开发的统一门户系统，统一移动端，数据、审批流互联互通，主动推送管理层，决策层数据，方便知悉业务数据（需根据信息服务中心开发进度，全力支持，力争集团范围第一个使用）。 （三）长期策略（1-2年） 1.建设管理部智能体（2026年12月初见成效） 目前进展 目前，建设管理部专属的“智能办公助手”已经完成了软件系统的搭建，就像为每位同事配备了一个“数字大脑”。它主要有四个核心本事： 量身定制办公小秘书：每位同事都能根据自己的工作内容，创建一个懂自己的“聊天助手”，它不仅能聊天，还能像“插线板”一样连接其他工具、整理报表、识别扫描件里的合同文字。 打造部室“数字图书馆”：用户可以把手头的业务资料、规章制度丢给它。它能快速学习并理解这些文件，帮助用户总结重点、提供思路，甚至辅助用户做决策。
+
+一、前言 随着数字化转型深入推进，建设管理部已建成"工程建设管理系统"与"造价指标管理平台"两套核心系统。为充分发挥系统效能，提升工作效率、数据标准化水平及决策科学性，特制定本工作思路方案，明确数字化建设方向、重点任务及实施路径。 二、系统现状分析 （一）成熟功能 项目信息组： 1.建设项目库：实现工程建设项目管理，实现了与集团其他业务系统互联互通。 2.参建单位：统一管理项目参建单位信息，实现了与系统互联互通。 3.相关方管理：根据信息服务中心、财务管理部近期工作思路，后期业务方面可能会有变化。 3.项目通讯录：维护项目参建人员信息 4.建设手续：系统化管理项目各阶段手续 计划运行组： 总投资计划：支持项目总投资计划信息维护 年度投资计划：管理项目年度投资计划 年度纳统计划：管理项目年度纳统计划 项目进展与问题填报：实时反馈项目进展 月度完成投资填报（预估数/确定数）：支持实际投资数据填报 节假日生产经营情况：汇总节假日加班及产值数据 国资监管系统数据对比：实现与国资监管系统数据快速对比 （二）正在完善功能 "两拖欠"管理：优化工作流程，实现处置标准化 农民工欠薪诉求：管理欠薪诉求登记事项，支持线上报表生成
+
+年度目标分解表：分解年度投资目标，明确责任主体，且与上年度完成值同比（4月份） 固定资产投资完成情况对比：以责任主体为单位，同比，环比对应数据（4月份） 重点项目一览表：展示重点项目信息，支持快速查询（4月份） 完成率低的项目表：识别并跟踪进度滞后的项目（4月份） 五、数字化转型策略 （一）短期策略（1-3个月） 1、针对系统：工程建设管理系统优化问题全部处理完成且符合业务要求，招采系统单独预估时间（详见附表）。（4月底） 2、针对高频使用功能，进一步优化用户界面与操作流程，减少用户操作步骤，提升用户体验。目前建管系统数据录入不够线性。（4月底） 3、征求系统新需求（3月底），针对本部室、事业部室(子公司)、集团信息服务中心，汇总筛选之后适时开发建设。（12月底） （二）中期策略（5-6个月） 1.依托通知待办功能，参考集团12345系统模式，需日常调度的数据能够系统自动提醒，需管理层、决策层知悉能够自动提醒（详见附表）。（6月份）
+
+依托集团信息服务中心的技术支撑与数据管理能力，我们将系统推进工程建设管理系统的数据资产入表工作，通过对数据的标准化处理和合规性审核，确保数据资产的真实性、准确性与可利用性，进一步夯实集团数据资产管理基础，为后续投融资决策提供坚实的数据支撑和可信依据，助力集团提升资金使用效率和战略投资精准度。（需依靠信息服务中心，待领导确定后，积极参与） 具身智能在工程建设方面的应用（1-2年） 调查研究，编制论文，在核心期刊发表。首先进行系统性的调查研究，收集相关数据并进行分析，确保研究的科学性和可靠性；然后基于调查结果编制论文，精心组织内容、论证严谨，并经过多次修改完善；最终目标是争取在核心期刊上发表，以促进学术交流并提升研究影响力。 低空飞行器在工程建设方面的应用（1-2年） 梳理应用场景，调查研究，编制论文，在核心期刊发表。" }] }]
+2026-02-16 14:36:36.065 [ThreadPoolTaskExecutor-1] ERROR s.service.helper.ApplicationHelper -调用的参数: parameters OpenAiChatRequestParameters{modelName="qwen-plus", temperature=null, topP=null, topK=null, frequencyPenalty=null, presencePenalty=null, maxOutputTokens=null, stopSequences=[], toolSpecifications=[ToolSpecification { name = "execute_query", description = "对数据库执行只读 SQL 查询", parameters = JsonObjectSchema {description = null, properties = {query=JsonStringSchema {description = "要执行的 SQL 查询 (仅限 SELECT)" }, limit=JsonIntegerSchema {description = "返回的最大行数" }}, required = [query], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "test_connection", description = "测试数据库连接状态", parameters = JsonObjectSchema {description = null, properties = {}, required = [], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "describe_table", description = "获取特定表的表结构、字段名、数据类型和中文含义", parameters = JsonObjectSchema {description = null, properties = {table_name=JsonStringSchema {description = null }}, required = [table_name], additionalProperties = null, definitions = {} } }], toolChoice=null, responseFormat=null, maxCompletionTokens=null, logitBias={}, parallelToolCalls=null, seed=null, user=null, store=null, metadata={}, serviceTier=null, reasoningEffort=null, customParameters={}}
+2026-02-16 14:47:49.751 [ThreadPoolTaskExecutor-1] ERROR s.service.helper.ApplicationHelper -调用的消息: message [UserMessage { name = null contents = [TextContent { text = "public模式下，constrct_projectinfo表中的字段中文含义？" }] }]
+2026-02-16 14:47:49.752 [ThreadPoolTaskExecutor-1] ERROR s.service.helper.ApplicationHelper -调用的参数: parameters OpenAiChatRequestParameters{modelName="qwen-plus", temperature=null, topP=null, topK=null, frequencyPenalty=null, presencePenalty=null, maxOutputTokens=null, stopSequences=[], toolSpecifications=[ToolSpecification { name = "execute_query", description = "对数据库执行只读 SQL 查询", parameters = JsonObjectSchema {description = null, properties = {query=JsonStringSchema {description = "要执行的 SQL 查询 (仅限 SELECT)" }, limit=JsonIntegerSchema {description = "返回的最大行数" }}, required = [query], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "test_connection", description = "测试数据库连接状态", parameters = JsonObjectSchema {description = null, properties = {}, required = [], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "describe_table", description = "获取特定表的表结构、字段名、数据类型和中文含义", parameters = JsonObjectSchema {description = null, properties = {table_name=JsonStringSchema {description = null }}, required = [table_name], additionalProperties = null, definitions = {} } }], toolChoice=null, responseFormat=null, maxCompletionTokens=null, logitBias={}, parallelToolCalls=null, seed=null, user=null, store=null, metadata={}, serviceTier=null, reasoningEffort=null, customParameters={}}
+2026-02-16 14:47:52.245 [ForkJoinPool.commonPool-worker-1] ERROR s.service.helper.ApplicationHelper -调用的消息: message [UserMessage { name = null contents = [TextContent { text = "public模式下，constrct_projectinfo表中的字段中文含义？" }] }, AiMessage { text = null, thinking = null, toolExecutionRequests = [ToolExecutionRequest { id = "call_9b2d07ec9e8f4964845cd7call_9b2d07ec9e8f4964845cd7", name = "describe_table", arguments = "{"table_name": "constrct_projectinfo"}" }], attributes = {} }, ToolExecutionResultMessage { id = "call_9b2d07ec9e8f4964845cd7call_9b2d07ec9e8f4964845cd7" toolName = "describe_table" text = "表名: constrct_projectinfo
+列信息:
+- id (character varying(32)) NOT NULL --- [中文含义: id]
+- proj_code (character varying(64)) NULL --- [中文含义: 项目编号]
+- proj_name (character varying(255)) NULL --- [中文含义: 项目名称]
+- proj_short_name (character varying(64)) NULL --- [中文含义: 项目简称]
+- proj_approval_name (character varying(255)) NULL --- [中文含义: 立项名称]
+- proposed_project_code (character varying(64)) NULL --- [中文含义: 拟建项目编码]
+- construction_proj_leader (character varying(64)) NULL --- [中文含义: 建设单位项目负责人]
+- full_name (character varying(255)) NULL --- [中文含义: 公司全称]
+- com_id (character varying(64)) NULL --- [中文含义: 责任部室ID]
+- construction_proj_phone (character varying(32)) NULL --- [中文含义: 建设单位项目负责人联系方式]
+- industry_title (character varying(255)) NULL --- [中文含义: 责任部室（子公司）/所属组织名称]
+- proj_type (character varying(64)) NULL --- [中文含义: 项目类别]
+- proj_type_value (character varying(128)) NULL --- [中文含义: 项目类别值]
+- proj_quality (character varying(64)) NULL --- [中文含义: 项目性质]
+- proj_quality_value (character varying(128)) NULL --- [中文含义: 项目性质值]
+- proj_status (character varying(64)) NULL --- [中文含义: 项目状态]
+- proj_unite_code (character varying(64)) NULL --- [中文含义: 项目统一编码]
+- proj_approval_time (character varying(64)) NULL --- [中文含义: 集团立项时间]
+- proj_approval_doc_number (character varying(64)) NULL --- [中文含义: 集团立项文号]
+- proj_approval_doc (character varying(64)) NULL --- [中文含义: 集团立项文件]
+- proj_approvaldoc_time (character varying(64)) NULL --- [中文含义: 政府立项批复时间]
+- government_doc_number (character varying(255)) NULL --- [中文含义: 政府立项批复文号]
+- proj_approvaldoc_filldoc (character varying(64)) NULL --- [中文含义: 政府立项批复文件或备案文件]
+- proj_approval_unit_name (character varying(255)) NULL --- [中文含义: 立项单位名称]
+- proj_approval_unit_quality (character varying(64)) NULL --- [中文含义: 立项单位性质名称]
+- plan_total_invest (numeric) NULL --- [中文含义: 计划总投资]
+- plan_invest_currency (character varying(64)) NULL --- [中文含义: 计划总投资币种]
+- proj_plan_time (numeric) NULL --- [中文含义: 项目计划工期]
+- proj_reality_time (numeric) NULL --- [中文含义: 项目实际工期]
+- plan_start_time (character varying(64)) NULL --- [中文含义: 计划开工日期]
+- plan_completion_time (character varying(64)) NULL --- [中文含义: 计划竣工日期]
+- reality_start_time (character varying(64)) NULL --- [中文含义: 实际开工日期]
+- reality_completion_time (character varying(64)) NULL --- [中文含义: 实际竣工日期]
+- site_area (numeric) NULL --- [中文含义: 用地面积]
+- covered_area (numeric) NULL --- [中文含义: 建筑面积]
+- overground_covered_area (numeric) NULL --- [中文含义: 地上建筑面积]
+- underground_covered_area (numeric) NULL --- [中文含义: 地下建筑面积]
+- length_road (numeric) NULL --- [中文含义: 道路长度]
+- construction_content (text) NULL --- [中文含义: 建设规模及主要建设内容]
+- proj_district_value (character varying(255)) NULL --- [中文含义: 项目所在片区]
+- proj_location (character varying(255)) NULL --- [中文含义: 项目所在地]
+- proj_four (text) NULL --- [中文含义: 立项项目四至]
+- longitude (character varying(32)) NULL --- [中文含义: 经度]
+- latitude (character varying(255)) NULL --- [中文含义: 纬度]
+- is_project (character varying(10)) NULL --- [中文含义: 是否是项目0：否 1：是]
+- annual_statistical_number (character varying(32)) NULL --- [中文含义: 年度序列]
+- create_by (character varying(32)) NULL --- [中文含义: 创建人员]
+- create_time (timestamp without time zone) NULL --- [中文含义: 创建时间]
+- update_by (character varying(32)) NULL --- [中文含义: 更改人员]
+- update_time (timestamp without time zone) NULL --- [中文含义: 更新时间]
+- proj_location_status (character varying(10)) NULL --- [中文含义: 项目所在地状态]
+- differ_proj_type (character varying(30)) NULL --- [中文含义: 项目类型 notConstruction非建设项目库 construction建设项目库 business经营项目库]
+- sequ (bigint) NULL --- [中文含义: 无]" }]
+2026-02-16 14:47:52.246 [ForkJoinPool.commonPool-worker-1] ERROR s.service.helper.ApplicationHelper -调用的参数: parameters OpenAiChatRequestParameters{modelName="qwen-plus", temperature=null, topP=null, topK=null, frequencyPenalty=null, presencePenalty=null, maxOutputTokens=null, stopSequences=[], toolSpecifications=[ToolSpecification { name = "execute_query", description = "对数据库执行只读 SQL 查询", parameters = JsonObjectSchema {description = null, properties = {query=JsonStringSchema {description = "要执行的 SQL 查询 (仅限 SELECT)" }, limit=JsonIntegerSchema {description = "返回的最大行数" }}, required = [query], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "test_connection", description = "测试数据库连接状态", parameters = JsonObjectSchema {description = null, properties = {}, required = [], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "describe_table", description = "获取特定表的表结构、字段名、数据类型和中文含义", parameters = JsonObjectSchema {description = null, properties = {table_name=JsonStringSchema {description = null }}, required = [table_name], additionalProperties = null, definitions = {} } }], toolChoice=null, responseFormat=null, maxCompletionTokens=null, logitBias={}, parallelToolCalls=null, seed=null, user=null, store=null, metadata={}, serviceTier=null, reasoningEffort=null, customParameters={}}
+2026-02-16 14:48:03.256 [ThreadPoolTaskExecutor-2] ERROR s.service.helper.ApplicationHelper -调用的消息: message [UserMessage { name = null contents = [TextContent { text = "public模式下，constrct_projectinfo表中的字段中文含义？" }] }]
+2026-02-16 14:48:03.256 [ThreadPoolTaskExecutor-2] ERROR s.service.helper.ApplicationHelper -调用的参数: parameters OpenAiChatRequestParameters{modelName="qwen-plus", temperature=null, topP=null, topK=null, frequencyPenalty=null, presencePenalty=null, maxOutputTokens=null, stopSequences=[], toolSpecifications=[ToolSpecification { name = "execute_query", description = "对数据库执行只读 SQL 查询", parameters = JsonObjectSchema {description = null, properties = {query=JsonStringSchema {description = "要执行的 SQL 查询 (仅限 SELECT)" }, limit=JsonIntegerSchema {description = "返回的最大行数" }}, required = [query], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "test_connection", description = "测试数据库连接状态", parameters = JsonObjectSchema {description = null, properties = {}, required = [], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "describe_table", description = "获取特定表的表结构、字段名、数据类型和中文含义", parameters = JsonObjectSchema {description = null, properties = {table_name=JsonStringSchema {description = null }}, required = [table_name], additionalProperties = null, definitions = {} } }], toolChoice=null, responseFormat=null, maxCompletionTokens=null, logitBias={}, parallelToolCalls=null, seed=null, user=null, store=null, metadata={}, serviceTier=null, reasoningEffort=null, customParameters={}}
+2026-02-16 14:48:05.502 [ForkJoinPool.commonPool-worker-1] ERROR s.service.helper.ApplicationHelper -调用的消息: message [UserMessage { name = null contents = [TextContent { text = "public模式下，constrct_projectinfo表中的字段中文含义？" }] }, AiMessage { text = null, thinking = null, toolExecutionRequests = [ToolExecutionRequest { id = "call_5b06b027ccaa47e9bfe92dcall_5b06b027ccaa47e9bfe92d", name = "describe_table", arguments = "{"table_name": "constrct_projectinfo"}" }], attributes = {} }, ToolExecutionResultMessage { id = "call_5b06b027ccaa47e9bfe92dcall_5b06b027ccaa47e9bfe92d" toolName = "describe_table" text = "表名: constrct_projectinfo
+列信息:
+- id (character varying(32)) NOT NULL --- [中文含义: id]
+- proj_code (character varying(64)) NULL --- [中文含义: 项目编号]
+- proj_name (character varying(255)) NULL --- [中文含义: 项目名称]
+- proj_short_name (character varying(64)) NULL --- [中文含义: 项目简称]
+- proj_approval_name (character varying(255)) NULL --- [中文含义: 立项名称]
+- proposed_project_code (character varying(64)) NULL --- [中文含义: 拟建项目编码]
+- construction_proj_leader (character varying(64)) NULL --- [中文含义: 建设单位项目负责人]
+- full_name (character varying(255)) NULL --- [中文含义: 公司全称]
+- com_id (character varying(64)) NULL --- [中文含义: 责任部室ID]
+- construction_proj_phone (character varying(32)) NULL --- [中文含义: 建设单位项目负责人联系方式]
+- industry_title (character varying(255)) NULL --- [中文含义: 责任部室（子公司）/所属组织名称]
+- proj_type (character varying(64)) NULL --- [中文含义: 项目类别]
+- proj_type_value (character varying(128)) NULL --- [中文含义: 项目类别值]
+- proj_quality (character varying(64)) NULL --- [中文含义: 项目性质]
+- proj_quality_value (character varying(128)) NULL --- [中文含义: 项目性质值]
+- proj_status (character varying(64)) NULL --- [中文含义: 项目状态]
+- proj_unite_code (character varying(64)) NULL --- [中文含义: 项目统一编码]
+- proj_approval_time (character varying(64)) NULL --- [中文含义: 集团立项时间]
+- proj_approval_doc_number (character varying(64)) NULL --- [中文含义: 集团立项文号]
+- proj_approval_doc (character varying(64)) NULL --- [中文含义: 集团立项文件]
+- proj_approvaldoc_time (character varying(64)) NULL --- [中文含义: 政府立项批复时间]
+- government_doc_number (character varying(255)) NULL --- [中文含义: 政府立项批复文号]
+- proj_approvaldoc_filldoc (character varying(64)) NULL --- [中文含义: 政府立项批复文件或备案文件]
+- proj_approval_unit_name (character varying(255)) NULL --- [中文含义: 立项单位名称]
+- proj_approval_unit_quality (character varying(64)) NULL --- [中文含义: 立项单位性质名称]
+- plan_total_invest (numeric) NULL --- [中文含义: 计划总投资]
+- plan_invest_currency (character varying(64)) NULL --- [中文含义: 计划总投资币种]
+- proj_plan_time (numeric) NULL --- [中文含义: 项目计划工期]
+- proj_reality_time (numeric) NULL --- [中文含义: 项目实际工期]
+- plan_start_time (character varying(64)) NULL --- [中文含义: 计划开工日期]
+- plan_completion_time (character varying(64)) NULL --- [中文含义: 计划竣工日期]
+- reality_start_time (character varying(64)) NULL --- [中文含义: 实际开工日期]
+- reality_completion_time (character varying(64)) NULL --- [中文含义: 实际竣工日期]
+- site_area (numeric) NULL --- [中文含义: 用地面积]
+- covered_area (numeric) NULL --- [中文含义: 建筑面积]
+- overground_covered_area (numeric) NULL --- [中文含义: 地上建筑面积]
+- underground_covered_area (numeric) NULL --- [中文含义: 地下建筑面积]
+- length_road (numeric) NULL --- [中文含义: 道路长度]
+- construction_content (text) NULL --- [中文含义: 建设规模及主要建设内容]
+- proj_district_value (character varying(255)) NULL --- [中文含义: 项目所在片区]
+- proj_location (character varying(255)) NULL --- [中文含义: 项目所在地]
+- proj_four (text) NULL --- [中文含义: 立项项目四至]
+- longitude (character varying(32)) NULL --- [中文含义: 经度]
+- latitude (character varying(255)) NULL --- [中文含义: 纬度]
+- is_project (character varying(10)) NULL --- [中文含义: 是否是项目0：否 1：是]
+- annual_statistical_number (character varying(32)) NULL --- [中文含义: 年度序列]
+- create_by (character varying(32)) NULL --- [中文含义: 创建人员]
+- create_time (timestamp without time zone) NULL --- [中文含义: 创建时间]
+- update_by (character varying(32)) NULL --- [中文含义: 更改人员]
+- update_time (timestamp without time zone) NULL --- [中文含义: 更新时间]
+- proj_location_status (character varying(10)) NULL --- [中文含义: 项目所在地状态]
+- differ_proj_type (character varying(30)) NULL --- [中文含义: 项目类型 notConstruction非建设项目库 construction建设项目库 business经营项目库]
+- sequ (bigint) NULL --- [中文含义: 无]" }]
+2026-02-16 14:48:05.502 [ForkJoinPool.commonPool-worker-1] ERROR s.service.helper.ApplicationHelper -调用的参数: parameters OpenAiChatRequestParameters{modelName="qwen-plus", temperature=null, topP=null, topK=null, frequencyPenalty=null, presencePenalty=null, maxOutputTokens=null, stopSequences=[], toolSpecifications=[ToolSpecification { name = "execute_query", description = "对数据库执行只读 SQL 查询", parameters = JsonObjectSchema {description = null, properties = {query=JsonStringSchema {description = "要执行的 SQL 查询 (仅限 SELECT)" }, limit=JsonIntegerSchema {description = "返回的最大行数" }}, required = [query], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "test_connection", description = "测试数据库连接状态", parameters = JsonObjectSchema {description = null, properties = {}, required = [], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "describe_table", description = "获取特定表的表结构、字段名、数据类型和中文含义", parameters = JsonObjectSchema {description = null, properties = {table_name=JsonStringSchema {description = null }}, required = [table_name], additionalProperties = null, definitions = {} } }], toolChoice=null, responseFormat=null, maxCompletionTokens=null, logitBias={}, parallelToolCalls=null, seed=null, user=null, store=null, metadata={}, serviceTier=null, reasoningEffort=null, customParameters={}}
+2026-02-16 14:57:51.362 [ThreadPoolTaskExecutor-3] ERROR s.service.helper.ApplicationHelper -调用的消息: message [UserMessage { name = null contents = [TextContent { text = "public模式下，constrct_projectinfo表中的字段中文含义？" }] }]
+2026-02-16 14:57:51.363 [ThreadPoolTaskExecutor-3] ERROR s.service.helper.ApplicationHelper -调用的参数: parameters OpenAiChatRequestParameters{modelName="qwen-plus", temperature=null, topP=null, topK=null, frequencyPenalty=null, presencePenalty=null, maxOutputTokens=null, stopSequences=[], toolSpecifications=[ToolSpecification { name = "execute_query", description = "对数据库执行只读 SQL 查询", parameters = JsonObjectSchema {description = null, properties = {query=JsonStringSchema {description = "要执行的 SQL 查询 (仅限 SELECT)" }, limit=JsonIntegerSchema {description = "返回的最大行数" }}, required = [query], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "test_connection", description = "测试数据库连接状态", parameters = JsonObjectSchema {description = null, properties = {}, required = [], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "describe_table", description = "获取特定表的表结构、字段名、数据类型和中文含义", parameters = JsonObjectSchema {description = null, properties = {table_name=JsonStringSchema {description = null }}, required = [table_name], additionalProperties = null, definitions = {} } }], toolChoice=null, responseFormat=null, maxCompletionTokens=null, logitBias={}, parallelToolCalls=null, seed=null, user=null, store=null, metadata={}, serviceTier=null, reasoningEffort=null, customParameters={}}
+2026-02-16 14:57:53.770 [ForkJoinPool.commonPool-worker-10] ERROR s.service.helper.ApplicationHelper -调用的消息: message [UserMessage { name = null contents = [TextContent { text = "public模式下，constrct_projectinfo表中的字段中文含义？" }] }, AiMessage { text = null, thinking = null, toolExecutionRequests = [ToolExecutionRequest { id = "call_60b0a48ff7ed40f7b59fa2call_60b0a48ff7ed40f7b59fa2", name = "describe_table", arguments = "{"table_name": "constrct_projectinfo"}" }], attributes = {} }, ToolExecutionResultMessage { id = "call_60b0a48ff7ed40f7b59fa2call_60b0a48ff7ed40f7b59fa2" toolName = "describe_table" text = "表名: constrct_projectinfo
+列信息:
+- id (character varying(32)) NOT NULL --- [中文含义: id]
+- proj_code (character varying(64)) NULL --- [中文含义: 项目编号]
+- proj_name (character varying(255)) NULL --- [中文含义: 项目名称]
+- proj_short_name (character varying(64)) NULL --- [中文含义: 项目简称]
+- proj_approval_name (character varying(255)) NULL --- [中文含义: 立项名称]
+- proposed_project_code (character varying(64)) NULL --- [中文含义: 拟建项目编码]
+- construction_proj_leader (character varying(64)) NULL --- [中文含义: 建设单位项目负责人]
+- full_name (character varying(255)) NULL --- [中文含义: 公司全称]
+- com_id (character varying(64)) NULL --- [中文含义: 责任部室ID]
+- construction_proj_phone (character varying(32)) NULL --- [中文含义: 建设单位项目负责人联系方式]
+- industry_title (character varying(255)) NULL --- [中文含义: 责任部室（子公司）/所属组织名称]
+- proj_type (character varying(64)) NULL --- [中文含义: 项目类别]
+- proj_type_value (character varying(128)) NULL --- [中文含义: 项目类别值]
+- proj_quality (character varying(64)) NULL --- [中文含义: 项目性质]
+- proj_quality_value (character varying(128)) NULL --- [中文含义: 项目性质值]
+- proj_status (character varying(64)) NULL --- [中文含义: 项目状态]
+- proj_unite_code (character varying(64)) NULL --- [中文含义: 项目统一编码]
+- proj_approval_time (character varying(64)) NULL --- [中文含义: 集团立项时间]
+- proj_approval_doc_number (character varying(64)) NULL --- [中文含义: 集团立项文号]
+- proj_approval_doc (character varying(64)) NULL --- [中文含义: 集团立项文件]
+- proj_approvaldoc_time (character varying(64)) NULL --- [中文含义: 政府立项批复时间]
+- government_doc_number (character varying(255)) NULL --- [中文含义: 政府立项批复文号]
+- proj_approvaldoc_filldoc (character varying(64)) NULL --- [中文含义: 政府立项批复文件或备案文件]
+- proj_approval_unit_name (character varying(255)) NULL --- [中文含义: 立项单位名称]
+- proj_approval_unit_quality (character varying(64)) NULL --- [中文含义: 立项单位性质名称]
+- plan_total_invest (numeric) NULL --- [中文含义: 计划总投资]
+- plan_invest_currency (character varying(64)) NULL --- [中文含义: 计划总投资币种]
+- proj_plan_time (numeric) NULL --- [中文含义: 项目计划工期]
+- proj_reality_time (numeric) NULL --- [中文含义: 项目实际工期]
+- plan_start_time (character varying(64)) NULL --- [中文含义: 计划开工日期]
+- plan_completion_time (character varying(64)) NULL --- [中文含义: 计划竣工日期]
+- reality_start_time (character varying(64)) NULL --- [中文含义: 实际开工日期]
+- reality_completion_time (character varying(64)) NULL --- [中文含义: 实际竣工日期]
+- site_area (numeric) NULL --- [中文含义: 用地面积]
+- covered_area (numeric) NULL --- [中文含义: 建筑面积]
+- overground_covered_area (numeric) NULL --- [中文含义: 地上建筑面积]
+- underground_covered_area (numeric) NULL --- [中文含义: 地下建筑面积]
+- length_road (numeric) NULL --- [中文含义: 道路长度]
+- construction_content (text) NULL --- [中文含义: 建设规模及主要建设内容]
+- proj_district_value (character varying(255)) NULL --- [中文含义: 项目所在片区]
+- proj_location (character varying(255)) NULL --- [中文含义: 项目所在地]
+- proj_four (text) NULL --- [中文含义: 立项项目四至]
+- longitude (character varying(32)) NULL --- [中文含义: 经度]
+- latitude (character varying(255)) NULL --- [中文含义: 纬度]
+- is_project (character varying(10)) NULL --- [中文含义: 是否是项目0：否 1：是]
+- annual_statistical_number (character varying(32)) NULL --- [中文含义: 年度序列]
+- create_by (character varying(32)) NULL --- [中文含义: 创建人员]
+- create_time (timestamp without time zone) NULL --- [中文含义: 创建时间]
+- update_by (character varying(32)) NULL --- [中文含义: 更改人员]
+- update_time (timestamp without time zone) NULL --- [中文含义: 更新时间]
+- proj_location_status (character varying(10)) NULL --- [中文含义: 项目所在地状态]
+- differ_proj_type (character varying(30)) NULL --- [中文含义: 项目类型 notConstruction非建设项目库 construction建设项目库 business经营项目库]
+- sequ (bigint) NULL --- [中文含义: 无]" }]
+2026-02-16 14:57:53.770 [ForkJoinPool.commonPool-worker-10] ERROR s.service.helper.ApplicationHelper -调用的参数: parameters OpenAiChatRequestParameters{modelName="qwen-plus", temperature=null, topP=null, topK=null, frequencyPenalty=null, presencePenalty=null, maxOutputTokens=null, stopSequences=[], toolSpecifications=[ToolSpecification { name = "execute_query", description = "对数据库执行只读 SQL 查询", parameters = JsonObjectSchema {description = null, properties = {query=JsonStringSchema {description = "要执行的 SQL 查询 (仅限 SELECT)" }, limit=JsonIntegerSchema {description = "返回的最大行数" }}, required = [query], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "test_connection", description = "测试数据库连接状态", parameters = JsonObjectSchema {description = null, properties = {}, required = [], additionalProperties = null, definitions = {} } }, ToolSpecification { name = "describe_table", description = "获取特定表的表结构、字段名、数据类型和中文含义", parameters = JsonObjectSchema {description = null, properties = {table_name=JsonStringSchema {description = null }}, required = [table_name], additionalProperties = null, definitions = {} } }], toolChoice=null, responseFormat=null, maxCompletionTokens=null, logitBias={}, parallelToolCalls=null, seed=null, user=null, store=null, metadata={}, serviceTier=null, reasoningEffort=null, customParameters={}}

@@ -1,0 +1,546 @@
+2026-02-23 23:21:50.760 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:21:50.813 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:21:50.814 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:21:51.733 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:21:51.743 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:21:51.745 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:21:51.745 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:21:51.785 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:21:51.787 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 936 ms
+2026-02-23 23:21:53.480 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:21:53.507 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:21:53.516 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.097 seconds (process running for 3.819)
+2026-02-23 23:22:42.989 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:22:42.989 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:22:42.990 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 0 ms
+2026-02-23 23:22:43.155 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-23 23:22:43.398 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@21160e0a
+2026-02-23 23:22:43.400 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-23 23:27:07.636 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-23 23:27:12.647 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:17.650 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:22.651 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:27.653 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:32.656 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:37.658 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:42.661 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:47.664 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:52.259 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-23 23:27:52.666 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:57.263 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:27:57.668 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:02.266 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:02.670 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:07.268 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:07.673 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:12.270 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:12.677 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:17.272 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:17.680 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:22.273 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:22.681 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:27.277 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:27.683 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:32.279 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:32.685 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:37.281 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:37.688 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:42.283 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:42.693 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:47.286 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:47.695 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:52.288 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:52.696 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:57.290 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:28:57.699 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:02.292 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:02.701 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:07.295 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:07.703 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:12.298 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:12.707 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:17.301 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:17.710 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:22.302 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:22.711 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:27.305 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:27.713 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:32.308 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:32.715 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:37.311 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:37.718 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:42.313 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:42.722 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:47.316 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:47.724 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:52.318 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:52.726 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:57.322 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:29:57.728 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:02.324 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:02.730 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:07.326 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:07.732 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:12.329 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:12.735 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:17.331 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:17.737 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:22.334 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:22.739 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:27.337 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:27.741 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:32.339 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:32.743 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:37.341 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:37.746 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:42.344 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:42.749 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:47.346 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:47.752 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:52.349 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:52.753 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:57.351 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:30:57.755 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:02.354 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:02.757 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:07.356 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:07.759 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:12.359 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:12.762 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:17.361 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:17.765 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:22.362 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:22.767 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:27.365 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:27.770 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:32.367 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:32.772 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:31:38.045 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:31:38.090 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:31:38.090 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:31:39.067 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:31:39.079 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:31:39.082 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:31:39.083 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:31:39.126 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:31:39.127 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1005 ms
+2026-02-23 23:31:40.686 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:31:40.704 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:31:40.713 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.91 seconds (process running for 3.637)
+2026-02-23 23:31:58.954 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:31:58.955 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:31:58.957 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-23 23:34:10.698 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:34:10.747 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:34:10.748 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:34:12.048 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:34:12.057 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:34:12.061 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:34:12.062 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:34:12.092 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:34:12.093 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1307 ms
+2026-02-23 23:34:14.010 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:34:14.054 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:34:14.065 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.728 seconds (process running for 4.716)
+2026-02-23 23:34:40.271 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:34:40.271 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:34:40.274 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 2 ms
+2026-02-23 23:35:32.838 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-23 23:35:33.003 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7a606dfb
+2026-02-23 23:35:33.005 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-23 23:36:29.988 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:36:30.031 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:36:30.032 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:36:31.039 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:36:31.045 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:36:31.048 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:36:31.049 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:36:31.075 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:36:31.076 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1008 ms
+2026-02-23 23:36:32.385 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:36:32.404 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:36:32.411 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.661 seconds (process running for 3.154)
+2026-02-23 23:36:52.733 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:36:52.734 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:36:52.735 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-23 23:38:45.901 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:38:45.933 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:38:45.934 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:38:46.809 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:38:46.816 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:38:46.818 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:38:46.819 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:38:46.840 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:38:46.843 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 881 ms
+2026-02-23 23:38:48.312 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:38:48.328 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:38:48.335 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.654 seconds (process running for 3.157)
+2026-02-23 23:39:06.564 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:39:06.564 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:39:06.565 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-23 23:41:01.286 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:41:01.322 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:41:01.323 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:41:02.124 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:41:02.131 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:41:02.133 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:41:02.134 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:41:02.166 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:41:02.168 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 815 ms
+2026-02-23 23:41:03.639 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:41:03.652 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:41:03.661 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.655 seconds (process running for 3.203)
+2026-02-23 23:41:22.215 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:41:22.215 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:41:22.216 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-23 23:42:12.468 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:42:12.509 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:42:12.510 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:42:13.463 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:42:13.470 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:42:13.471 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:42:13.472 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:42:13.493 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:42:13.495 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 951 ms
+2026-02-23 23:42:14.933 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:42:14.955 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:42:14.963 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.73 seconds (process running for 3.202)
+2026-02-23 23:42:26.435 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:42:26.440 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:42:26.441 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-23 23:44:43.504 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-23 23:44:43.621 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@572d4a7c
+2026-02-23 23:44:43.622 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-23 23:49:08.435 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:49:08.503 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:49:08.505 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:49:09.362 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:49:09.369 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:49:09.371 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:49:09.371 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:49:09.401 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:49:09.402 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 865 ms
+2026-02-23 23:49:10.901 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:49:10.922 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:49:10.933 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.805 seconds (process running for 3.289)
+2026-02-23 23:49:17.037 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:49:17.037 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:49:17.040 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 2 ms
+2026-02-23 23:49:37.521 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-23 23:49:37.649 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7a48c7b3
+2026-02-23 23:49:37.650 [http-nio-8989-exec-6] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-23 23:50:16.812 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:50:16.851 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 8 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:50:16.852 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:50:17.637 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:50:17.644 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:50:17.646 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:50:17.647 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:50:17.672 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:50:17.674 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 795 ms
+2026-02-23 23:50:19.058 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:50:19.070 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:50:19.078 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.477 seconds (process running for 3.047)
+2026-02-23 23:50:23.647 [http-nio-8989-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:50:23.647 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:50:23.649 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 2 ms
+2026-02-23 23:50:23.771 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-23 23:50:23.913 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@52819bca
+2026-02-23 23:50:23.914 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-23 23:58:21.161 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-23 23:58:21.222 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-23 23:58:21.224 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-23 23:58:22.187 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-23 23:58:22.195 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:58:22.198 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-23 23:58:22.199 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-23 23:58:22.232 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-23 23:58:22.234 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 966 ms
+2026-02-23 23:58:24.021 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-23 23:58:24.040 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-23 23:58:24.049 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.205 seconds (process running for 3.777)
+2026-02-23 23:58:28.866 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-23 23:58:28.867 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-23 23:58:28.870 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 3 ms
+2026-02-23 23:59:00.544 [http-nio-8989-exec-5] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-23 23:59:00.721 [http-nio-8989-exec-5] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@605b2178
+2026-02-23 23:59:00.723 [http-nio-8989-exec-5] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-23 23:59:31.117 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-23 23:59:36.126 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:59:41.129 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:59:46.131 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:59:51.133 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-23 23:59:56.135 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...

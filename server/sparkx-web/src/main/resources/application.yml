@@ -1,0 +1,41 @@
+server:
+  port: 8989
+
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    # 修改 1: 在 Docker 内部，数据库主机名是服务名 "postgres"，端口是内部端口 "5432"
+    url: jdbc:postgresql://postgres:5432/sparkx
+    username: sparkx
+    password: 123123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        temp:
+          use_jdbc_metadata_defaults: false
+  servlet:
+    multipart:
+      enabled: true
+      file-size-threshold: 0
+      max-file-size: 50MB
+      max-request-size: 100MB
+  mvc:
+    async:
+      request-timeout: 80000
+  web:
+    resources:
+      # 修改 2: 静态资源映射必须指向 Docker 卷挂载的路径 /data/upload
+      static-locations: classpath:/static/, file:${upload.upload-path}
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: flag
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+upload:
+  # 修改 3: 必须改为 /data/upload，这样才能和 docker-compose.yml 里的 volumes 对应上
+  upload-path: /data/upload

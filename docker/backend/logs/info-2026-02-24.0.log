@@ -1,0 +1,1576 @@
+2026-02-24 00:00:01.137 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:06.145 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:11.147 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:16.149 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:21.150 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:26.154 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:31.156 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:36.159 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:41.162 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:46.164 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:51.166 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:00:56.168 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:01.170 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:06.174 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:11.176 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:16.179 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:21.181 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:26.183 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:31.186 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:36.190 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:41.193 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:46.195 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:51.197 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:01:56.199 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:01.202 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:06.205 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:11.208 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:16.210 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:21.212 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:26.214 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:31.217 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:36.221 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:41.224 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:46.227 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:51.228 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:02:56.231 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:01.234 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:06.238 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:11.241 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:16.243 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:21.245 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:26.248 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:31.250 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:36.253 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:41.256 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:46.259 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:51.260 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:03:56.262 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:01.265 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:06.268 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:11.271 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:16.274 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:21.275 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:26.278 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:31.280 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:36.284 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:41.287 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:46.290 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:51.292 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:04:56.294 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:01.296 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:06.300 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:11.302 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:16.305 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:21.306 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:26.309 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:31.311 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:36.315 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:41.318 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:46.320 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:51.321 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:05:56.323 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:01.326 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:06.331 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:11.333 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:16.336 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:21.338 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:26.340 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:31.343 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:36.348 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:41.351 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:46.353 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:51.354 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:06:56.357 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:01.359 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:06.363 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:11.366 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:16.368 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:21.370 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:26.372 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:30.681 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:07:30.686 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:07:31.375 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:31.493 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 00:07:36.379 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:41.382 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:46.385 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:51.387 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:07:56.390 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:08:01.393 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:08:06.397 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:08:11.399 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:08:16.401 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:08:21.402 [OkHttp http://host.docker.internal:3001/...] INFO  d.l.mcp.client.DefaultMcpClient -
+                Trying to reconnect...
+2026-02-24 00:08:36.047 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 00:08:36.090 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 00:08:36.091 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 00:08:37.281 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 00:08:37.288 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:08:37.289 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 00:08:37.290 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 00:08:37.310 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 00:08:37.311 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1150 ms
+2026-02-24 00:08:39.013 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:08:39.038 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 00:08:39.054 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.258 seconds (process running for 3.934)
+2026-02-24 00:08:58.819 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 00:08:58.820 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 00:08:58.821 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 00:08:59.002 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 00:08:59.265 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4eaff5ea
+2026-02-24 00:08:59.268 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 00:24:41.739 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 00:24:41.782 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 00:24:41.783 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 00:24:42.892 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 00:24:42.901 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:24:42.903 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 00:24:42.903 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 00:24:42.925 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 00:24:42.927 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1112 ms
+2026-02-24 00:24:44.593 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:24:44.623 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 00:24:44.636 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.159 seconds (process running for 3.833)
+2026-02-24 00:24:45.874 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 00:24:45.875 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 00:24:45.876 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 00:24:46.052 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 00:24:46.254 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3398ff7f
+2026-02-24 00:24:46.256 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 00:30:22.103 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 00:30:22.144 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 00:30:22.145 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 00:30:23.159 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 00:30:23.168 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:30:23.170 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 00:30:23.171 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 00:30:23.193 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 00:30:23.195 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1017 ms
+2026-02-24 00:30:24.686 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:30:24.722 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 00:30:24.734 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.894 seconds (process running for 3.8)
+2026-02-24 00:30:25.224 [http-nio-8989-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 00:30:25.225 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 00:30:25.226 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 00:30:25.382 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 00:30:25.548 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7e006267
+2026-02-24 00:30:25.550 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 00:36:17.577 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 00:36:17.622 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 00:36:17.623 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 00:36:18.572 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 00:36:18.581 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:36:18.583 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 00:36:18.584 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 00:36:18.609 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 00:36:18.610 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 952 ms
+2026-02-24 00:36:20.465 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:36:20.639 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 00:36:20.659 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.428 seconds (process running for 4.139)
+2026-02-24 00:36:26.776 [http-nio-8989-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 00:36:26.776 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 00:36:26.778 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 00:36:26.947 [http-nio-8989-exec-1] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 00:36:27.197 [http-nio-8989-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@9b98bb0
+2026-02-24 00:36:27.200 [http-nio-8989-exec-1] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 00:37:31.589 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:37:31.600 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:37:31.695 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 00:39:31.594 [ThreadPoolTaskExecutor-2] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 00:39:31.595 [ThreadPoolTaskExecutor-2] INFO  a.d.h.tokenizers.jni.LibUtils -
+                Extracting native/lib/linux-x86_64/cpu/libtokenizers.so to cache ...
+2026-02-24 00:47:06.657 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 00:47:06.702 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 00:47:06.704 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 00:47:07.673 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 00:47:07.682 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:47:07.685 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 00:47:07.685 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 00:47:07.710 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 00:47:07.711 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 971 ms
+2026-02-24 00:47:09.285 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:47:09.309 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 00:47:09.317 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.889 seconds (process running for 3.65)
+2026-02-24 00:47:27.908 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 00:47:27.909 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 00:47:27.910 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 00:47:28.078 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 00:47:28.260 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@32789ca5
+2026-02-24 00:47:28.263 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 00:50:36.826 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 00:50:37.030 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:50:37.040 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:50:37.250 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 00:51:20.534 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 00:51:20.596 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 00:51:20.597 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 00:51:21.894 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 00:51:21.903 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:51:21.905 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 00:51:21.906 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 00:51:21.932 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 00:51:21.934 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1298 ms
+2026-02-24 00:51:23.825 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:51:23.841 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 00:51:23.849 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.597 seconds (process running for 4.393)
+2026-02-24 00:51:24.701 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 00:51:24.701 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 00:51:24.702 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 00:51:24.826 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 00:51:24.969 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3e015ad2
+2026-02-24 00:51:24.970 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 00:52:03.186 [http-nio-8989-exec-5] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 00:52:03.376 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:52:03.388 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 00:52:03.637 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 00:57:41.422 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 00:57:41.494 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 00:57:41.495 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 00:57:42.571 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 00:57:42.584 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:57:42.588 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 00:57:42.588 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 00:57:42.620 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 00:57:42.622 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1091 ms
+2026-02-24 00:57:44.390 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 00:57:44.426 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 00:57:44.436 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.326 seconds (process running for 4.073)
+2026-02-24 01:11:26.631 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 01:11:26.632 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 01:11:26.633 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 01:11:26.877 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 01:11:27.067 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@103862fb
+2026-02-24 01:11:27.070 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 02:05:35.570 [http-nio-8989-exec-4] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 02:05:35.776 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:05:35.787 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:05:35.992 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 02:10:52.539 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:10:52.546 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:10:52.596 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 02:17:39.550 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 02:17:39.609 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 02:17:39.610 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 02:17:40.622 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 02:17:40.631 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:17:40.633 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 02:17:40.633 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 02:17:40.657 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 02:17:40.658 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1004 ms
+2026-02-24 02:17:42.250 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:17:42.269 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 02:17:42.280 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.043 seconds (process running for 3.877)
+2026-02-24 02:22:44.845 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 02:22:44.896 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 02:22:44.897 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 02:22:46.128 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 02:22:46.137 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:22:46.142 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 02:22:46.142 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 02:22:46.166 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 02:22:46.168 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1224 ms
+2026-02-24 02:22:47.838 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:22:47.869 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 02:22:47.881 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.35 seconds (process running for 4.004)
+2026-02-24 02:24:07.114 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 02:24:07.115 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 02:24:07.116 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 02:24:07.384 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 02:24:07.648 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@33588213
+2026-02-24 02:24:07.650 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 02:24:21.261 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 02:24:21.443 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:24:21.453 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:24:21.633 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 02:26:15.576 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 02:26:15.630 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 02:26:15.631 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 02:26:16.650 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 02:26:16.662 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:26:16.665 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 02:26:16.665 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 02:26:16.696 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 02:26:16.700 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1024 ms
+2026-02-24 02:26:18.359 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:26:18.395 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 02:26:18.405 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.155 seconds (process running for 3.896)
+2026-02-24 02:27:07.209 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 02:27:07.209 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 02:27:07.211 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 02:27:07.353 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 02:27:07.484 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2f811301
+2026-02-24 02:27:07.485 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 02:27:20.525 [http-nio-8989-exec-1] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/2a3a1f9cf60e43ffb811a18d6220a889.pdf
+2026-02-24 02:27:20.526 [http-nio-8989-exec-1] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/2a3a1f9cf60e43ffb811a18d6220a889.pdf
+2026-02-24 02:27:20.801 [http-nio-8989-exec-1] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 3202
+2026-02-24 02:27:21.913 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 02:27:22.050 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:27:22.059 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:27:22.252 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 02:31:11.092 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 02:31:11.146 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 02:31:11.147 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 02:31:12.133 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 02:31:12.140 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:31:12.142 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 02:31:12.142 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 02:31:12.166 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 02:31:12.168 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 975 ms
+2026-02-24 02:31:13.701 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 02:31:13.718 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 02:31:13.729 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.891 seconds (process running for 3.409)
+2026-02-24 02:31:52.995 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 02:31:52.995 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 02:31:52.996 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 02:31:53.118 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 02:31:53.261 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1803f51d
+2026-02-24 02:31:53.262 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 02:32:08.618 [http-nio-8989-exec-1] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/f59f5e2a84604ebf9b39fba74a327203.pdf
+2026-02-24 02:32:08.619 [http-nio-8989-exec-1] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/f59f5e2a84604ebf9b39fba74a327203.pdf
+2026-02-24 02:32:08.823 [http-nio-8989-exec-1] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 3202
+2026-02-24 02:32:09.723 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 02:32:09.905 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:32:09.914 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 02:32:10.116 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 02:34:47.692 [http-nio-8989-exec-6] INFO  s.web.config.ExceptionHandlerConfig -
+                业务信息不支持的文件类型: sql
+2026-02-24 03:22:33.141 [http-nio-8989-exec-10] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/af9043870ca34146ac53903b841db358.png
+2026-02-24 03:22:33.142 [http-nio-8989-exec-10] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/af9043870ca34146ac53903b841db358.png
+2026-02-24 03:22:33.145 [http-nio-8989-exec-10] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 21
+2026-02-24 03:22:33.196 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:22:33.204 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:22:33.300 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 03:24:39.135 [http-nio-8989-exec-7] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/eaed52e5c697478c853f56589f5ec2c2.jpeg
+2026-02-24 03:24:39.136 [http-nio-8989-exec-7] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/eaed52e5c697478c853f56589f5ec2c2.jpeg
+2026-02-24 03:24:39.137 [http-nio-8989-exec-7] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 22
+2026-02-24 03:24:39.153 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:24:39.158 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:24:39.211 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 03:27:51.509 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 03:27:51.563 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 03:27:51.565 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 03:27:52.548 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 03:27:52.556 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:27:52.558 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 03:27:52.559 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 03:27:52.592 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 03:27:52.599 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 994 ms
+2026-02-24 03:27:54.722 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:27:54.757 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 03:27:54.769 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.597 seconds (process running for 4.358)
+2026-02-24 03:27:55.079 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 03:27:55.080 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 03:27:55.084 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 4 ms
+2026-02-24 03:27:55.289 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 03:27:55.520 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@31ca7728
+2026-02-24 03:27:55.523 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 03:28:05.714 [http-nio-8989-exec-10] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: 
+2026-02-24 03:28:06.734 [http-nio-8989-exec-10] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 03:28:06.870 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:28:06.878 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:28:07.035 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 03:29:17.315 [http-nio-8989-exec-6] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/598162a30fbb4f2eaec06beed46a25c4.jpg
+2026-02-24 03:29:17.315 [http-nio-8989-exec-6] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/598162a30fbb4f2eaec06beed46a25c4.jpg
+2026-02-24 03:29:17.317 [http-nio-8989-exec-6] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 21
+2026-02-24 03:29:17.331 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:29:17.339 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:29:17.377 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 03:31:39.358 [http-nio-8989-exec-9] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/8749d0f6e8c64d8bacb211bbba37febf.pdf
+2026-02-24 03:31:39.359 [http-nio-8989-exec-9] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/8749d0f6e8c64d8bacb211bbba37febf.pdf
+2026-02-24 03:31:39.557 [http-nio-8989-exec-9] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 3202
+2026-02-24 03:31:39.577 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:31:39.583 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:31:39.633 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 03:33:37.600 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 03:33:37.649 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 03:33:37.650 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 03:33:38.529 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 03:33:38.540 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:33:38.543 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 03:33:38.543 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 03:33:38.569 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 03:33:38.572 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 886 ms
+2026-02-24 03:33:40.197 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:33:40.229 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 03:33:40.237 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.884 seconds (process running for 3.496)
+2026-02-24 03:35:22.874 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 03:35:22.875 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 03:35:22.876 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 03:35:23.010 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 03:35:23.152 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@45919140
+2026-02-24 03:35:23.153 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 03:35:32.775 [http-nio-8989-exec-8] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/0897cfc77da742039c33105bdbe5c650.jpg
+2026-02-24 03:35:32.775 [http-nio-8989-exec-8] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/0897cfc77da742039c33105bdbe5c650.jpg
+2026-02-24 03:35:32.776 [http-nio-8989-exec-8] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 21
+2026-02-24 03:35:33.676 [http-nio-8989-exec-8] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 03:35:33.810 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:35:33.819 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:35:34.013 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 03:47:16.828 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 03:47:16.870 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 03:47:16.871 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 03:47:17.851 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 03:47:17.859 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:47:17.861 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 03:47:17.861 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 03:47:17.884 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 03:47:17.887 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 979 ms
+2026-02-24 03:47:19.508 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:47:19.533 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 03:47:19.541 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.951 seconds (process running for 3.557)
+2026-02-24 03:48:09.641 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 03:48:09.642 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 03:48:09.643 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 03:48:09.774 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 03:48:09.954 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@fb8586c
+2026-02-24 03:48:09.955 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 03:48:27.389 [http-nio-8989-exec-2] INFO  s.service.extend.chat.AgentChat -
+                收到聊天请求，fileUrl: /files/20260224/8091035192004714bea5d5fbdcb6bbac.jpg
+2026-02-24 03:48:27.390 [http-nio-8989-exec-2] INFO  s.service.extend.chat.AgentChat -
+                开始读取文件内容: /files/20260224/8091035192004714bea5d5fbdcb6bbac.jpg
+2026-02-24 03:48:27.391 [http-nio-8989-exec-2] INFO  s.service.extend.chat.AgentChat -
+                文件内容读取完成，长度: 21
+2026-02-24 03:48:28.319 [http-nio-8989-exec-2] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 03:48:28.459 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:48:28.467 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 03:48:28.621 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 03:52:58.032 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 03:52:58.073 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 03:52:58.074 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 03:52:58.989 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 03:52:59.000 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:52:59.002 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 03:52:59.003 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 03:52:59.028 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 03:52:59.030 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 923 ms
+2026-02-24 03:53:00.702 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 03:53:00.725 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 03:53:00.736 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.973 seconds (process running for 3.516)
+2026-02-24 04:03:47.440 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 04:03:47.441 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 04:03:47.442 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 04:03:55.083 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 04:03:55.228 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7dcec906
+2026-02-24 04:03:55.230 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 04:03:56.404 [http-nio-8989-exec-3] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 04:03:56.582 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:03:56.590 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:03:57.596 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:04:27.385 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:04:27.392 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:04:28.195 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:05:13.464 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":2,"result":{"content":[{"type":"text","text":"OCR 识别失败: 文件类型不支持"}],"structuredContent":{"result":"OCR 识别失败: 文件类型不支持"},"isError":false}}
+2026-02-24 04:07:38.076 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 04:07:38.128 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 04:07:38.129 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 04:07:39.261 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 04:07:39.275 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:07:39.280 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 04:07:39.281 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 04:07:39.332 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 04:07:39.334 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1152 ms
+2026-02-24 04:07:41.123 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:07:41.150 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 04:07:41.159 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.415 seconds (process running for 4.319)
+2026-02-24 04:07:45.659 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 04:07:45.659 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 04:07:45.661 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 04:07:45.801 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 04:07:45.984 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@818c138
+2026-02-24 04:07:45.986 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 04:07:59.858 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 04:07:59.999 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:08:00.007 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:08:00.873 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:10:48.667 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 04:10:48.719 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 04:10:48.720 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 04:10:49.619 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 04:10:49.627 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:10:49.630 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 04:10:49.631 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 04:10:49.652 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 04:10:49.654 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 886 ms
+2026-02-24 04:10:51.228 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:10:51.258 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 04:10:51.267 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.897 seconds (process running for 3.429)
+2026-02-24 04:11:27.755 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 04:11:27.756 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 04:11:27.757 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 04:11:27.899 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 04:11:28.053 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4368f449
+2026-02-24 04:11:28.055 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 04:12:01.307 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 04:12:01.435 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:12:01.443 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:12:02.376 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:23:55.328 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 04:23:55.373 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 04:23:55.375 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 04:23:56.314 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 04:23:56.322 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:23:56.324 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 04:23:56.325 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 04:23:56.347 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 04:23:56.349 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 934 ms
+2026-02-24 04:23:57.884 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:23:57.913 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 04:23:57.923 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.886 seconds (process running for 3.522)
+2026-02-24 04:33:31.425 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 04:33:31.472 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 04:33:31.473 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 04:33:32.507 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 04:33:32.516 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:33:32.519 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 04:33:32.520 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 04:33:32.544 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 04:33:32.546 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1038 ms
+2026-02-24 04:33:34.171 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:33:34.201 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 04:33:34.209 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.031 seconds (process running for 3.676)
+2026-02-24 04:33:57.040 [http-nio-8989-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 04:33:57.041 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 04:33:57.042 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 04:33:57.205 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 04:33:57.408 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3ddea33f
+2026-02-24 04:33:57.410 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 04:34:13.968 [http-nio-8989-exec-10] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 04:34:14.112 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:34:14.121 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:34:14.291 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:34:42.104 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:34:42.108 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:34:42.140 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:35:16.412 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:35:16.417 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:35:16.442 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:35:38.433 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:35:38.464 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:35:39.205 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:38:17.028 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 04:38:17.067 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 04:38:17.068 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 04:38:17.983 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 04:38:17.994 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:38:17.996 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 04:38:17.996 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 04:38:18.019 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 04:38:18.021 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 913 ms
+2026-02-24 04:38:19.606 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:38:19.631 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 04:38:19.641 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.867 seconds (process running for 3.444)
+2026-02-24 04:38:47.156 [http-nio-8989-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 04:38:47.156 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 04:38:47.158 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 2 ms
+2026-02-24 04:38:47.316 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 04:38:47.467 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2945a33
+2026-02-24 04:38:47.469 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 04:38:59.344 [http-nio-8989-exec-2] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 04:38:59.504 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:38:59.514 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:39:00.423 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:49:29.544 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 04:49:29.589 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 04:49:29.590 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 04:49:30.719 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 04:49:30.732 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:49:30.735 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 04:49:30.736 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 04:49:30.767 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 04:49:30.771 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1146 ms
+2026-02-24 04:49:32.509 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:49:32.529 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 04:49:32.536 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.255 seconds (process running for 3.901)
+2026-02-24 04:50:03.490 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 04:50:03.490 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 04:50:03.492 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 2 ms
+2026-02-24 04:50:03.637 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 04:50:03.799 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7111ff69
+2026-02-24 04:50:03.801 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 04:50:24.448 [http-nio-8989-exec-2] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 04:50:24.587 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:50:24.597 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:50:25.621 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 04:58:44.657 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 04:58:44.698 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 04:58:44.699 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 04:58:45.732 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 04:58:45.744 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:58:45.747 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 04:58:45.747 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 04:58:45.778 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 04:58:45.780 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1043 ms
+2026-02-24 04:58:47.509 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 04:58:47.536 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 04:58:47.546 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.162 seconds (process running for 3.855)
+2026-02-24 04:59:06.054 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 04:59:06.055 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 04:59:06.056 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 04:59:06.224 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 04:59:06.407 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@115dd8f6
+2026-02-24 04:59:06.409 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 04:59:26.130 [http-nio-8989-exec-10] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 04:59:26.294 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:59:26.304 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 04:59:27.229 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 05:07:38.049 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:07:38.056 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:07:38.771 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 05:11:45.403 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 05:11:45.450 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 05:11:45.451 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 05:11:46.441 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 05:11:46.450 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 05:11:46.456 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 05:11:46.456 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 05:11:46.490 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 05:11:46.492 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 995 ms
+2026-02-24 05:11:48.092 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 05:11:48.121 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 05:11:48.128 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.067 seconds (process running for 3.736)
+2026-02-24 05:23:03.403 [http-nio-8989-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 05:23:03.404 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 05:23:03.405 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 05:23:03.626 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 05:23:03.931 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@e81f43b
+2026-02-24 05:23:03.933 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 05:23:18.698 [http-nio-8989-exec-6] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 05:23:18.854 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:23:18.862 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:23:19.839 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 05:32:06.515 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 05:32:06.569 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 05:32:06.572 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 05:32:07.576 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 05:32:07.586 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 05:32:07.588 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 05:32:07.588 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 05:32:07.613 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 05:32:07.615 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 998 ms
+2026-02-24 05:32:09.100 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 05:32:09.137 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 05:32:09.143 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.929 seconds (process running for 3.595)
+2026-02-24 05:45:17.637 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 05:45:17.638 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 05:45:17.639 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 05:45:17.832 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 05:45:17.985 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4e2b770b
+2026-02-24 05:45:17.987 [http-nio-8989-exec-4] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 05:45:45.388 [http-nio-8989-exec-1] INFO  s.s.s.i.home.FileContentServiceImpl -
+                开始OCR识别图片: /files/20260224/113875c9ebab4dce9b789dc0bfe6a503.jpg
+2026-02-24 05:45:46.099 [http-nio-8989-exec-1] INFO  s.s.s.i.home.FileContentServiceImpl -
+                OCR识别完成，结果长度: 109
+2026-02-24 05:45:47.036 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 05:45:47.190 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:45:47.198 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:45:47.412 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 05:45:49.245 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":2,"result":{"content":[{"type":"text","text":"发生错误: Incorrect padding"}],"structuredContent":{"result":"发生错误: Incorrect padding"},"isError":false}}
+2026-02-24 05:55:40.915 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 05:55:40.964 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 05:55:40.965 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 05:55:42.111 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 05:55:42.123 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 05:55:42.127 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 05:55:42.127 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 05:55:42.167 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 05:55:42.169 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 1162 ms
+2026-02-24 05:55:43.957 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 05:55:43.987 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 05:55:43.997 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 3.538 seconds (process running for 4.344)
+2026-02-24 05:55:44.630 [http-nio-8989-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 05:55:44.631 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 05:55:44.632 [http-nio-8989-exec-2] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 05:55:44.803 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 05:55:44.983 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2b584a23
+2026-02-24 05:55:44.985 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 05:56:25.860 [http-nio-8989-exec-5] INFO  s.s.s.i.home.FileContentServiceImpl -
+                开始OCR识别图片: /files/20260224/cb72016621d6474a8833f7589f419bf0.jpg
+2026-02-24 05:56:26.506 [http-nio-8989-exec-5] INFO  s.s.s.i.home.FileContentServiceImpl -
+                OCR识别完成，结果长度: 115
+2026-02-24 05:56:27.426 [http-nio-8989-exec-5] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 05:56:27.580 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:56:27.589 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 05:56:27.818 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 06:00:52.469 [http-nio-8989-exec-6] INFO  s.s.s.i.home.FileContentServiceImpl -
+                开始OCR识别图片: /files/20260224/93914ad96b754cf0ad8beafeea09f5f3.png
+2026-02-24 06:00:52.630 [http-nio-8989-exec-6] INFO  s.s.s.i.home.FileContentServiceImpl -
+                OCR识别完成，结果长度: 34
+2026-02-24 06:00:52.658 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 06:00:52.665 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 06:00:52.724 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 06:01:29.795 [http-nio-8989-exec-7] INFO  s.s.s.i.home.FileContentServiceImpl -
+                开始OCR识别图片: /files/20260224/739258c7d31f4df794568e4d1ce726dd.png
+2026-02-24 06:01:30.275 [http-nio-8989-exec-7] INFO  s.s.s.i.home.FileContentServiceImpl -
+                OCR识别完成，结果长度: 49
+2026-02-24 06:01:30.289 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 06:01:30.294 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 06:01:30.334 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 06:02:08.789 [http-nio-8989-exec-3] INFO  s.s.s.i.home.FileContentServiceImpl -
+                开始OCR识别图片: /files/20260224/e957953258874b44bce6106c96072026.png
+2026-02-24 06:02:09.282 [http-nio-8989-exec-3] INFO  s.s.s.i.home.FileContentServiceImpl -
+                OCR识别完成，结果长度: 49
+2026-02-24 06:02:09.295 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 06:02:09.326 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.1"}}}
+2026-02-24 06:02:09.355 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 10:12:14.274 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 10:12:14.312 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 10:12:14.313 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 10:12:15.131 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 10:12:15.139 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 10:12:15.142 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 10:12:15.143 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 10:12:15.180 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 10:12:15.183 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 840 ms
+2026-02-24 10:12:16.728 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 10:12:16.746 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 10:12:16.757 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.749 seconds (process running for 3.46)
+2026-02-24 10:23:18.719 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 10:23:18.720 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 10:23:18.722 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 2 ms
+2026-02-24 10:23:18.983 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 10:23:19.269 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@79b41801
+2026-02-24 10:23:19.272 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 10:23:48.142 [http-nio-8989-exec-3] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 10:23:48.143 [http-nio-8989-exec-3] INFO  a.d.h.tokenizers.jni.LibUtils -
+                Extracting native/lib/linux-x86_64/cpu/libtokenizers.so to cache ...
+2026-02-24 10:23:48.359 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:23:48.368 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:23:48.569 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 10:30:47.075 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 10:30:47.124 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 10:30:47.129 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 10:30:48.118 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 10:30:48.127 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 10:30:48.130 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 10:30:48.131 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 10:30:48.154 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 10:30:48.156 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 987 ms
+2026-02-24 10:30:49.666 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 10:30:49.694 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 10:30:49.704 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.917 seconds (process running for 3.505)
+2026-02-24 10:31:20.794 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 10:31:20.795 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 10:31:20.797 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 10:31:20.906 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 10:31:21.066 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4ade2437
+2026-02-24 10:31:21.068 [http-nio-8989-exec-3] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 10:31:32.874 [http-nio-8989-exec-1] INFO  s.service.extend.chat.AgentChat -
+                fileUrl: null
+2026-02-24 10:31:33.770 [http-nio-8989-exec-1] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 10:31:33.898 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:31:33.907 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:31:34.088 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 10:31:48.416 [http-nio-8989-exec-3] INFO  s.service.extend.chat.AgentChat -
+                fileUrl: null
+2026-02-24 10:31:48.430 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:31:48.435 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:31:48.471 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 10:41:40.652 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 10:41:40.721 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 10:41:40.722 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 10:41:44.538 [background-preinit] INFO  o.h.validator.internal.util.Version -
+                HV000001: Hibernate Validator 9.0.0.CR1
+2026-02-24 10:41:44.582 [main] INFO  sparkx.web.SparkXWebApplication -
+                Starting SparkXWebApplication using Java 17.0.15 with PID 7 (/app/sparkx-web.jar started by root in /app)
+2026-02-24 10:41:44.583 [main] INFO  sparkx.web.SparkXWebApplication -
+                No active profile set, falling back to 1 default profile: "default"
+2026-02-24 10:41:45.520 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat initialized with port 8989 (http)
+2026-02-24 10:41:45.530 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Initializing ProtocolHandler ["http-nio-8989"]
+2026-02-24 10:41:45.533 [main] INFO  o.a.catalina.core.StandardService -
+                Starting service [Tomcat]
+2026-02-24 10:41:45.534 [main] INFO  o.a.catalina.core.StandardEngine -
+                Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-24 10:41:45.567 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring embedded WebApplicationContext
+2026-02-24 10:41:45.569 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -
+                Root WebApplicationContext: initialization completed in 949 ms
+2026-02-24 10:41:47.274 [main] INFO  o.a.coyote.http11.Http11NioProtocol -
+                Starting ProtocolHandler ["http-nio-8989"]
+2026-02-24 10:41:47.294 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -
+                Tomcat started on port 8989 (http) with context path '/'
+2026-02-24 10:41:47.300 [main] INFO  sparkx.web.SparkXWebApplication -
+                Started SparkXWebApplication in 2.997 seconds (process running for 3.495)
+2026-02-24 10:43:35.406 [http-nio-8989-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -
+                Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24 10:43:35.407 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Initializing Servlet 'dispatcherServlet'
+2026-02-24 10:43:35.408 [http-nio-8989-exec-1] INFO  o.s.web.servlet.DispatcherServlet -
+                Completed initialization in 1 ms
+2026-02-24 10:43:35.535 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Starting...
+2026-02-24 10:43:35.714 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool -
+                HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@52d504a2
+2026-02-24 10:43:35.716 [http-nio-8989-exec-2] INFO  com.zaxxer.hikari.HikariDataSource -
+                HikariPool-1 - Start completed.
+2026-02-24 10:43:50.789 [http-nio-8989-exec-9] INFO  ai.djl.util.Platform -
+                Found matching platform from: jar:nested:/app/sparkx-web.jar/!BOOT-INF/lib/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-02-24 10:43:50.792 [http-nio-8989-exec-9] INFO  a.d.h.tokenizers.jni.LibUtils -
+                Extracting native/lib/linux-x86_64/cpu/libtokenizers.so to cache ...
+2026-02-24 10:43:51.023 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:43:51.036 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:43:51.258 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 10:58:00.441 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:58:00.447 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 10:58:00.503 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 11:03:23.184 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 11:03:23.190 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 11:03:23.224 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 11:03:40.857 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 11:03:40.861 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 11:03:40.886 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
+2026-02-24 11:03:59.379 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 11:03:59.383 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2024-11-05","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"TextIn-OCR","version":"3.0.2"}}}
+2026-02-24 11:03:59.407 [OkHttp http://mcp-server:8000/...] INFO  MCP -
+                < {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"textin_ocr_image","description":"使用 TextIn OCR 识别图片中的中文及手写文字\n:param image_base64: 图片的 Base64 编码字符串","inputSchema":{"additionalProperties":false,"properties":{"image_base64":{"type":"string"}},"required":["image_base64"],"type":"object"},"outputSchema":{"properties":{"result":{"type":"string"}},"required":["result"],"type":"object","x-fastmcp-wrap-result":true},"_meta":{"fastmcp":{"tags":[]}}}]}}
